@@ -1,6 +1,6 @@
 ---
 title: "Cryogenic Propellant Transfer Pipe Rack"
-summary: "Single-bay steel pipe rack designed to ASCE 7 / AISC standards for cryogenic LOX, CH4, and GN2 lines, drafted in AutoCAD."
+summary: "Preliminary design of a single-bay steel pipe rack using ASCE 7 loads for cryogenic LOX, CH4, and GN2 lines, drafted in AutoCAD."
 tags: [structural, AutoCAD, steel design]
 ---
 
@@ -32,7 +32,7 @@ A 300 lb maintenance live load was applied at midspan to account for personnel a
 
 Wind load was calculated using ASCE 7 methodology:
 
-qz = 0.00265 × 0.85 × 1 × 0.85 × 92² = 15.65 psf
+qz = 0.00256 × 0.85 × 1 × 0.85 × 92² = 15.65 psf
 
 Applied over a projected area of 40 ft² with a force coefficient (Cf) of 1.8, this produced a lateral wind force of:
 
@@ -40,12 +40,12 @@ Applied over a projected area of 40 ft² with a force coefficient (Cf) of 1.8, t
 
 **Load Combinations**
 
-Governing load combinations were checked per ASCE 7:
+Two load combinations were checked per ASCE 7:
 
-- 1.2D + 1.6L = 1.2(4,061.04) + 1.6(300) = **5,353.248 lb**
-- 1.2D + 1W + L = 5,353.248 + 1,126.8 = **6,480.048 lb**
+- 1.2D + 1.6L = 1.2(4,061.04) + 1.6(300) = **5,353 lb vertical**
+- 1.2D + 1.0W + L = 1.2(4,061.04) + 300 = **5,173 lb vertical**, acting with **1,127 lb lateral**
 
-The combined dead, live, and wind case governed the design, and this value was carried forward into member sizing for the bent.
+Gravity and wind act in different directions, so they are applied to the frame together rather than added into a single load.
 
 ## Standards & Codes
 
@@ -60,6 +60,6 @@ Drafted in AutoCAD as drawing **S-101 — "Cryogenic Transfer Pipe Rack"**, 1/4"
 
 ## Outcome
 
-The governing load case — 1.2D + 1W + L — produced a total bent load of 6,480.048 lb, which was used to size the bent's structural members per AISC provisions. [Fill in: final selected member sizes/shapes, e.g. column and beam sections chosen, and how they satisfied the governing load case.]
+I developed the geometry and design loads for a typical bent, then evaluated two ASCE 7 load combinations. The gravity case produced the largest vertical load, 5,353 lb. The wind case produced 5,173 lb vertical with 1,127 lb lateral. I documented the preliminary design in an AutoCAD structural drawing (S-101).
 
-Given more time, [fill in: anything you'd refine further — e.g. checking additional load combinations like seismic, refining the insulation weight assumption with manufacturer data, or running a deflection check under thermal contraction of the cryogenic lines].
+Next, I plan to verify the beam and columns under AISC 360, then check seismic loads and the effects of thermal contraction in the cryogenic lines.
